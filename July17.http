@@ -1,0 +1,6 @@
+@Juky17_HostAddress = http://localhost:5267
+
+GET {{July17_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

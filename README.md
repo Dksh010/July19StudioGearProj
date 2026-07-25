@@ -14,4 +14,4 @@ Built to practice asynchronous service layers, DTO validation, and separation of
 
 ## Tech
 * C# / .NET
-* Entity Framework Core
+* EF Core
